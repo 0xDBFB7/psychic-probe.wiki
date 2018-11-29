@@ -10,7 +10,7 @@ Many industrial high-bandwidth isolation systems use fiber optic cables. TOSLINK
 
 This is a bit more complexity than I want, though - and I'll need to build a separate RX module for each probe.
 
-A simple optocoupler seems like a better option.
+A simple optocoupler and some shielded wire seems like a better option.
 
 ### Local storage
 
