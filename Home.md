@@ -27,5 +27,5 @@ An analog switch is used to select the channel.
 
 Then, two op amps in parallel amplify the signal by 10 and 100 times, respectively. These two streams are then each offset by 3.3/2 before being fed into separate ADC inputs.
 
-A window comparator is used to determine if the signal is within the low-scale range. This saves us from sampling the ADC twice - we just need to read the digital pin. This'll cause aliasing and stuff at high frequencies, but we're not that interested in signal integrity. 
+A window comparator could be used to determine if the signal is within the low-scale range, saving us from sampling the ADC twice - we just need to read the digital pin. This'll cause aliasing and stuff at high frequencies, but we're not that interested in signal integrity. 
 
